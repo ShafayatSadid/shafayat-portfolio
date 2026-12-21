@@ -54,8 +54,8 @@ export function Hero() {
   const [isStatsVisible, setIsStatsVisible] = useState(false);
 
   // কাউন্টার হুক কল (এখন isStatsVisible পাস করা হলো)
-  const projectCount = useCountUp(4, isStatsVisible, 3000);
-  const satisfactionCount = useCountUp(100, isStatsVisible, 3000);
+  const projectCount = useCountUp(7, isStatsVisible, 1000);
+  const satisfactionCount = useCountUp(100, isStatsVisible, 1000);
 
   useEffect(() => {
     let i = 0;

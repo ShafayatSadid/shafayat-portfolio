@@ -44,7 +44,7 @@ export default function ProjectDetailsClient({ id }: { id: string }) {
   }
 
   return (
-    <main className="mx-auto max-w-3xl px-4 py-24">
+    <main className="mx-auto max-w-3xl px-4 py-5 md:py-10">
       <Link href="/my-work" className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
         <ArrowLeft className="size-4" /> Back to Projects
       </Link>
@@ -66,13 +66,13 @@ export default function ProjectDetailsClient({ id }: { id: string }) {
 
       <div className="space-y-12">
         <section>
-          <h2 className="mb-4 text-2xl font-bold">Project Overview</h2>
+          <h2 className="mb-4 text-2xl font-bold">Project Description</h2>
           <p className="text-muted-foreground leading-relaxed text-lg">{project.description}</p>
         </section>
 
         {/* Markdown Supported: Challenges */}
         <section>
-          <h2 className="mb-4 text-2xl font-bold">Key Engineering Challenges</h2>
+          <h2 className="mb-4 text-2xl font-bold"></h2>
           
 
           {project.challenges ? (
@@ -88,7 +88,7 @@ export default function ProjectDetailsClient({ id }: { id: string }) {
 
         {/* Markdown Supported: Improvements */}
         <section>
-          <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold">Future Improvements & Roadmap</h2>
+          <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold"><span className="hidden md:flex">Future </span>Improvements & Roadmap</h2>
           {project.improvements ? (
             <div className="prose prose-lg dark:prose-invert max-w-none text-muted-foreground prose-p:leading-relaxed prose-a:text-primary prose-pre:bg-muted prose-code:text-primary prose-code:bg-primary/10 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded-md prose-code:before:content-none prose-code:after:content-none">
               <ReactMarkdown remarkPlugins={[remarkGfm]}>
